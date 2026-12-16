@@ -4,8 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GameVault</title>
-    <link rel = "stylesheet" href="css/style.css" />
-    <link rel = "stylesheet" href="css/responsive.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel ="stylesheet" href="css/style.css" />
+    <link rel ="stylesheet" href="css/responsive.css" />
 </head>
 <body>
 <header class="navbar">
@@ -23,6 +24,170 @@
             <button id="openWishlistBtn">Wishlist (0)</button>
         </div>
     </div>
-</header>   
+</header>  
+<section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tagline">Game store</span>
+        <h1>Game Vault official site</h1>
+        <p>here you can find any genre of Games</p>
+        <a href="#categories" class="btn-outline">Categories</a>
+      </div>
+
+      <div class="hero-card">
+        <span class="badge">Featured</span>
+        <h2>God of War</h2>
+        <p class="price">₹3,999.00</p>
+        <button class="btn-outline">+ Add to Wishlist</button>
+      </div>
+    </div>
+  </section> 
+  <section id="categories" class="categories">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Browse Genres</span>
+        <h2>Categories</h2>
+      </div>
+
+      <div class="genre-grid">
+        <div class="genre-card"><h3>Action &amp; Adventure</h3></div>
+        <div class="genre-card"><h3>Role-Playing (RPG)</h3></div>
+        <div class="genre-card"><h3>First-Person Shooter</h3></div>
+        <div class="genre-card"><h3>Strategy &amp; Tactics</h3></div>
+        <div class="genre-card"><h3>Simulation</h3></div>
+        <div class="genre-card"><h3>Sports &amp; Racing</h3></div>
+        <div class="genre-card"><h3>Horror &amp; Survival</h3></div>
+        <div class="genre-card"><h3>Indie &amp; Platformer</h3></div>
+        <div class="genre-card"><h3>Open World</h3></div>
+        <div class="genre-card"><h3>Multiplayer &amp; Co-op</h3></div>
+      </div>
+    </div>
+  </section>
+  <section id="games" class="games-section">
+    <div class="container">
+      <div class="section-head games-head">
+        <div>
+          <span class="tagline">Catalog</span>
+          <h2 id="gamesHeading">All Games</h2>
+        </div>
+        <button id="resetFilterBtn" class="btn-outline">Show All</button>
+      </div>
+
+      <div class="games-grid">
+        <article class="game-card" data-category="Action &amp; Adventure">
+          <div class="cover-box">⚔️</div>
+          <span class="badge">Action &amp; Adventure</span>
+          <h3>God of War Ragnarok</h3>
+          <p class="price">₹3,999.00</p>
+          <button class="btn-outline">+ Add to Wishlist</button>
+        </article>
+
+        <article class="game-card" data-category="Role-Playing (RPG)">
+          <div class="cover-box">🛡️</div>
+          <span class="badge">Role-Playing (RPG)</span>
+          <h3>Elden Ring</h3>
+          <p class="price">₹2,999.00</p>
+          <button class="btn-outline">+ Add to Wishlist</button>
+        </article>
+
+        <article class="game-card" data-category="Open World">
+          <div class="cover-box">🌆</div>
+          <span class="badge">Open World</span>
+          <h3>Cyberpunk 2077</h3>
+          <p class="price">₹2,499.00</p>
+          <button class="btn-outline">+ Add to Wishlist</button>
+        </article>
+
+        <article class="game-card" data-category="First-Person Shooter">
+          <div class="cover-box">🎯</div>
+          <span class="badge">First-Person Shooter</span>
+          <h3>Counter-Strike 2 Prime</h3>
+          <p class="price">₹1,270.00</p>
+          <button class="btn-outline">+ Add to Wishlist</button>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="coupons" class="coupons-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Discounts</span>
+        <h2>Coupons</h2>
+      </div>
+
+      <div class="coupon-card">
+        <div>
+          <span class="badge">Active Promo</span>
+          <h3>WELCOME10</h3>
+          <p class="coupon-desc">10% off on your order at checkout</p>
+        </div>
+        <button class="btn-outline" data-code="WELCOME10">Copy Code</button>
+      </div>
+    </div>
+  </section>
+  <section id="orders" class="orders-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Purchase History</span>
+        <h2>Orders</h2>
+      </div>
+
+      <div class="table-wrap">
+        <table class="orders-table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Game</th>
+              <th>Date</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="ordersBody">
+            <tr>
+              <td>#GV-1024</td>
+              <td>God of War Ragnarok</td>
+              <td>2026-12-10</td>
+              <td>₹3,999.00</td>
+              <td><span class="badge">Completed</span></td>
+            </tr>
+            <tr>
+              <td>#GV-1025</td>
+              <td>Cyberpunk 2077</td>
+              <td>2026-12-14</td>
+              <td>₹2,499.00</td>
+              <td><span class="badge">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <section id="support" class="support-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="tagline">Help Desk</span>
+        <h2>Support</h2>
+      </div>
+
+      <div class="support-card">
+        <form class="support-form">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+          </div>
+          <input type="text" placeholder="Order ID (optional, e.g. #GV-1024)" />
+          <textarea rows="4" placeholder="Describe your issue..." required></textarea>
+          <button type="submit" class="btn-outline">Submit Ticket</button>
+        </form>
+      </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>GameVault</span>
+      <span>© 2026 GameVault Store</span>
+    </div>
+  </footer>
 </body>
 </html>
