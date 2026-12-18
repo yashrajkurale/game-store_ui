@@ -1,6 +1,6 @@
 :root {
-  --accent: #00e5ff;
-  --accent-glow: rgba(0, 229, 255, 0.1);
+  --accent: #0891b2;
+  --accent-hover: #0e7490;
   --bg-main: #252734;
   --bg-card: #2a2c39;
   --border: #3a3d4e;
@@ -47,14 +47,34 @@ body {
 }
 
 .nav-links a {
+  position: relative;
   color: var(--text-muted);
   text-decoration: none;
   font-size: 0.95rem;
   font-weight: 500;
+  padding-bottom: 4px;
+  transition: color 0.2s ease;
 }
 
-.nav-links a:hover {
-  color: var(--text-primary);
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent);
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+  width: 100%;
 }
 .nav-actions {
   display: flex;
@@ -757,4 +777,46 @@ section {
   gap: 1rem;
   margin-top: 2rem;
   flex-wrap: wrap;
+}
+.btn-outline,
+.filter-btn.active {
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  color: #11131a;
+  font-weight: 600;
+  box-shadow: none;
+}
+
+.btn-outline:hover,
+.filter-btn:hover {
+  background-color: transparent;
+  color: var(--accent);
+  border-color: var(--accent);
+  box-shadow: none;
+}
+
+.nav-links a {
+  position: relative;
+  text-decoration: none;
+  padding-bottom: 4px;
+  transition: color 0.2s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
 }
