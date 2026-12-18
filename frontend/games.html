@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Games — GameVault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel ="stylesheet" href="css/style.css" />
+    <link rel ="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-content">
+        <a href="#home" class="brand">GameVault</a>
+        <nav class="nav-links">
+            <a href="#home">Store</a>
+            <a href="#categories">Categories</a>
+            <a href="#coupons">Coupons</a>
+            <a href="#orders">Orders</a>
+            <a href="#support">Support</a>
+        </nav>
+        <div class="nav-actions">
+            <input type="text" id="searchInput" placeholder="Search here..."/>
+            <button id="openWishlistBtn">Wishlist (0)</button>
+        </div>
+    </div>
+</header>  
+<main>
+  <section class="games-section">
+    <div class="container">
+      <div class="section-head games-head">
+        <div>
+          <p class="eyebrow">Catalog</p>
+          <h2>All Games</h2>
+        </div>
+
+        <div class="filter-bar">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="action">Action</button>
+          <button class="filter-btn" data-category="rpg">RPG</button>
+          <button class="filter-btn" data-category="fps">FPS</button>
+          <button class="filter-btn" data-category="strategy">Strategy</button>
+        </div>
+      </div>
+
+      <div class="games-grid">
+        <div class="game-card">
+          <span class="badge">Action</span>
+          <h3>God of War</h3>
+          <p class="price">₹3,999.00</p>
+          <a href="game-details.html" class="btn-outline">View Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>GameVault</span>
+      <span>© 2026 GameVault Store</span>
+    </div>
+  </footer>
+</body>
+</html>
