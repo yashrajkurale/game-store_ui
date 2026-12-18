@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — GameVault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel ="stylesheet" href="css/style.css" />
+    <link rel ="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="container nav-content">
+    <a href="index.html" class="brand">GameVault</a>
+    <nav class="nav-links">
+      <a href="games.html">Store</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#coupons">Coupons</a>
+      <a href="orders.html">Orders</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <div class="nav-actions">
+      <input type="text" id="searchInput" placeholder="Search here..." />
+      <a href="cart.html" id="openWishlistBtn" class="filter-btn">Wishlist (0)</a>
+    </div>
+  </div>
+</header> 
+<main>
+  <section class="support-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Help Desk</p>
+        <h2>Support</h2>
+      </div>
+
+      <div class="support-grid">
+        <div class="support-card">
+          <h3>Submit a Ticket</h3>
+          <form class="support-form">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+
+            <label for="order-id">Order ID (optional)</label>
+            <input type="text" id="order-id" placeholder="e.g. #GV-1042" />
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Describe your issue..." required></textarea>
+
+            <button type="submit" class="btn-outline">Submit Ticket</button>
+          </form>
+        </div>
+
+        <div class="support-card">
+          <h3>Quick FAQ</h3>
+
+          <div class="faq-item">
+            <h4>Where do I find my game key?</h4>
+            <p class="meta-label">Open the Orders page and click "View Key" next to any delivered game.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>How do I apply a coupon code?</h4>
+            <p class="meta-label">Enter your code (like WELCOME10) inside the Order Summary box on the Cart page.</p>
+          </div>
+
+          <div class="faq-item">
+            <h4>What is your refund policy?</h4>
+            <p class="meta-label">Unredeemed keys are typically eligible for a refund within 14 days of purchase.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>GameVault</span>
+      <span>© 2026 GameVault Store</span>
+    </div>
+  </footer>
+</body>
+</html>
