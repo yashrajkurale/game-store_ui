@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart — GameVault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel ="stylesheet" href="css/style.css" />
+    <link rel ="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+<header class="navbar">
+    <div class="container nav-content">
+        <a href="#home" class="brand">GameVault</a>
+        <nav class="nav-links">
+            <a href="#home">Store</a>
+            <a href="#categories">Categories</a>
+            <a href="#coupons">Coupons</a>
+            <a href="#orders">Orders</a>
+            <a href="#support">Support</a>
+        </nav>
+        <div class="nav-actions">
+            <input type="text" id="searchInput" placeholder="Search here..."/>
+            <button id="openWishlistBtn">Wishlist (0)</button>
+        </div>
+    </div>
+</header>  
+<main>
+  <section class="cart-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Checkout</p>
+        <h2>Your Cart</h2>
+      </div>
+
+      <div class="cart-grid">
+        <div class="cart-items">
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <span class="badge">Action</span>
+              <h3>God of War</h3>
+              <p class="meta-label">PC (Steam / Epic)</p>
+            </div>
+            <div class="cart-item-actions">
+              <p class="price">₹3,999.00</p>
+              <button class="filter-btn">Remove</button>
+            </div>
+          </div>
+
+          <div class="cart-item">
+            <div class="cart-item-info">
+              <span class="badge">RPG</span>
+              <h3>Elden Ring</h3>
+              <p class="meta-label">PC (Steam)</p>
+            </div>
+            <div class="cart-item-actions">
+              <p class="price">₹3,499.00</p>
+              <button class="filter-btn">Remove</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary-card">
+          <h3>Order Summary</h3>
+
+          <div class="coupon-row">
+            <input type="text" placeholder="Coupon code (e.g. WELCOME10)" />
+            <button class="filter-btn">Apply</button>
+          </div>
+
+          <div class="summary-row">
+            <span class="meta-label">Subtotal</span>
+            <span>₹7,498.00</span>
+          </div>
+          <div class="summary-row">
+            <span class="meta-label">Discount</span>
+            <span>₹0.00</span>
+          </div>
+          <div class="summary-row summary-total">
+            <span>Total</span>
+            <span>₹7,498.00</span>
+          </div>
+
+          <a href="orders.html" class="btn-outline checkout-btn">Proceed to Checkout</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>GameVault</span>
+      <span>© 2026 GameVault Store</span>
+    </div>
+  </footer>
+</body>
+</html>
