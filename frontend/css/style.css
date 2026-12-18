@@ -713,3 +713,24 @@ main {
   margin: 0 0 0.35rem;
   font-size: 0.95rem;
 }
+html,
+body,
+main,
+section {
+  background-color: var(--bg-main);
+}
+
+.btn-outline,
+.filter-btn.active {
+  background-color: #161821;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  box-shadow: 0 0 6px var(--accent-glow);
+}
+
+.btn-outline:hover,
+.filter-btn:hover {
+  background-color: var(--accent);
+  color: #11131a;
+  box-shadow: 0 0 12px var(--accent-glow);
+}
